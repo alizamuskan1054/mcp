@@ -1,0 +1,54 @@
+{
+  "filesystem": {
+    "command": "cmd",
+    "args": ["/c", "npx", "-y", "@modelcontextprotocol/server-filesystem@2025.7.29", "C:\\Users\\aliza\\Desktop\\mcp\\mcp-chatbot"],
+    "transport": "stdio"
+  },
+  "git": {
+    "command": "uvx",
+    "args": ["--with", "mcp==1.29.0", "mcp-server-git"],
+    "transport": "stdio"
+  },
+  "fetch": {
+    "command": "uvx",
+    "args": ["--with", "mcp==1.29.0", "mcp-server-fetch"],
+    "transport": "stdio"
+  },
+  "github": {
+    "command": "cmd",
+    "args": ["/c", "npx", "-y", "@modelcontextprotocol/server-github"],
+    "env": { "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_PERSONAL_ACCESS_TOKEN}" },
+    "transport": "stdio"
+  },
+  "tavily": {
+    "command": "cmd",
+    "args": ["/c", "npx", "-y", "tavily-mcp"],
+    "env": { "TAVILY_API_KEY": "${TAVILY_API_KEY}" },
+    "transport": "stdio"
+  },
+  "hackernews": {
+    "command": "uvx",
+    "args": ["--with", "mcp==1.29.0", "mcp-hn"],
+    "transport": "stdio"
+  },
+  "arxiv": {
+    "command": "uvx",
+    "args": ["--with", "mcp==1.29.0", "arxiv-mcp-server"],
+    "transport": "stdio"
+  },
+  "duckduckgo": {
+    "command": "uvx",
+    "args": ["--with", "mcp==1.29.0", "duckduckgo-mcp-server"],
+    "transport": "stdio"
+  },
+  "wikipedia": {
+    "command": "uvx",
+    "args": ["--with", "mcp==1.29.0", "--from", "wikipedia-mcp-server", "wikipedia-mcp"],
+    "transport": "stdio"
+  },
+  "googletrends": {
+    "command": "uv",
+    "args": ["run", "python", "servers/google_trends_server.py"],
+    "transport": "stdio"
+  }
+}

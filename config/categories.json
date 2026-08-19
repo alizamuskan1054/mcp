@@ -1,0 +1,8 @@
+{
+  "files": ["filesystem"],
+  "gitlocal": ["git"],
+  "githubremote": ["github"],
+  "research": ["fetch", "tavily", "arxiv", "duckduckgo", "wikipedia"],
+  "news": ["hackernews", "tavily"],
+  "marketing": ["googletrends", "duckduckgo"]
+}
